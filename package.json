@@ -1,0 +1,15 @@
+{
+  "name": "daylog",
+  "version": "0.1.0",
+  "description": "Quick CLI for viewing memory/daylog entries",
+  "bin": {
+    "daylog": "./daylog.js"
+  },
+  "main": "daylog.js",
+  "keywords": ["memory", "diary", "log", "cli"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
